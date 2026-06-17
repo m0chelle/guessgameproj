@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"from logic_utils import check_guess; print\\('win:', check_guess\\(50,50\\)\\); print\\('too high:', check_guess\\(60,50\\)\\); print\\('too low:', check_guess\\(40,50\\)\\)\")"
+    ]
+  }
+}
